@@ -1,0 +1,79 @@
+.bg-dark-custom {
+    background-color: rgb(65, 65, 65);
+}
+
+.custom-main-wrapper {
+    max-width: 900px;
+    background-color: #FEF1DE;
+    min-height: 100dvh;
+}
+
+.recipe-container {
+    background-color: #FEF1DE;
+    border-color: #E2C49B !important;
+}
+
+.custom-title-color {
+    color: #7D3A23;
+}
+
+.custom-border-green {
+    border-color: #616835 !important;
+}
+
+.custom-text-green {
+    color: #616835;
+}
+
+.custom-text-brown {
+    color: #65301E;
+}
+
+.custom-border-light {
+    border-color: #E2C49B !important;
+}
+
+.bg-custom-accent {
+    background-color: #F6E5CB;
+}
+
+ul, ol {
+    list-style-position: inside;
+    padding-left: 0;
+}
+
+/* Анімація появи всієї сторінки знизу вгору */
+.fade-in-up {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Анімація фото при наведенні */
+.img-hover-zoom {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.img-hover-zoom:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Анімація карток при наведенні */
+.info-card, .instructions-card {
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(125, 58, 35, 0.2);
+}
